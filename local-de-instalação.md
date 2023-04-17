@@ -1,0 +1,1 @@
+mova os arquivos para biblioteca DigisparkKeyboard em C:\Users\*****\AppData\Local\Arduino15\packages\digistump\hardware\avr\1.6.7\libraries
